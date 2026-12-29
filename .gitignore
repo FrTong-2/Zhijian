@@ -1,0 +1,9 @@
+.work/
+*.user
+*.pdb
+*.exe
+*.dat
+*.bak
+boards.json*
+Thumbs.db
+/切换预览.webp
