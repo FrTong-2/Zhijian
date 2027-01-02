@@ -1,6 +1,6 @@
 # Zhijian · 纸间 · 紙間
 
-[简体中文](docs/zh-CN.md) · [日本語](docs/ja.md) · **English**
+[简体中文](docs/zh-CN.md) · [日本語](docs/ja.md) · **English** · [MIT License](LICENSE)
 
 A Windows corkboard for arranging sticky notes and connecting ideas with red thread. Each project has its own board. Switch projects and the whole board slides across, notes and all.
 
@@ -9,6 +9,8 @@ A Windows corkboard for arranging sticky notes and connecting ideas with red thr
 Run the single executable on Windows with .NET Framework 4.8. No installer or account is required. The globe in the top-right switches between English, Japanese and Simplified Chinese. Your choice is saved without translating your notes.
 
 ![A board with three sticky notes connected by red thread](docs/en.png)
+
+**Try a story board.** Give each character a note, use another color for clues and pin a red thread from each clue to the person who found it. Create a second board for the next chapter with Ctrl+N.
 
 ## Using the board
 
